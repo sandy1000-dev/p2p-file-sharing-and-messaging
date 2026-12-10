@@ -1,0 +1,8 @@
+# macOS files (the external drive adds ._ files next to every file)
+._*
+.DS_Store
+
+# Dependencies and local data
+node_modules/
+.env
+*.log
